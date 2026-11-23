@@ -1,0 +1,13 @@
+# dsh-preset-model — 按档位换模型
+# 这一行是插件自带的默认挂载方式；真实部署里配置在 profile 的 cordis.patch.yml，
+# 那份是整行替换 config，不深合并。
+- insert:
+    - id: dsh-preset-model
+      name: 'dsh-preset-model'
+      config:
+        presets:
+          # 档名跟 @deepseek-ai/dsh-agent-preset 注册的 id 对齐；不在表里的档一个字节都不动。
+          - preset: t6
+            provider: magpie-responses
+            model: 'sub2api/gpt-6.2-astra'
+            reasoningEffort: high

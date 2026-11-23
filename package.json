@@ -1,0 +1,38 @@
+{
+  "name": "dsh-preset-model",
+  "version": "0.1.0",
+  "description": "按 agentPreset 给子会话换模型路由：agent/created 里读 header.agentPreset，命中配置就调 agent.model.select",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js"
+  },
+  "files": [
+    "lib/**/*",
+    "cordis.patch.yml",
+    "README.md",
+    "AGENTS.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "sh -c 'b=$(mktemp -d /tmp/dsh-preset-model-test-XXXXXX) || exit 1; trap \"rm -rf \\\"$b\\\"\" EXIT INT TERM; TMPDIR=\"$b\" node --test test/; exit $?'"
+  },
+  "license": "MIT",
+  "author": "蓝色大肥鱼 <bigfatfish2026@163.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Cerallin-home/dsh-preset-model.git"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "preset",
+    "model-selection",
+    "subagent"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
