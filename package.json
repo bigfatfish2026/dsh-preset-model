@@ -23,6 +23,10 @@
     "type": "git",
     "url": "git+https://github.com/bigfatfish2026/dsh-preset-model.git"
   },
+  "homepage": "https://github.com/bigfatfish2026/dsh-preset-model#readme",
+  "bugs": {
+    "url": "https://github.com/bigfatfish2026/dsh-preset-model/issues"
+  },
   "keywords": [
     "deepseek-harness",
     "dsh-plugin",
