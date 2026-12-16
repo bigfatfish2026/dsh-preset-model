@@ -60,8 +60,8 @@ npm test
 重启宿主后开一张 t6 票，日志里应出现：
 
 ```
-preset-model: 档 t6 → magpie-responses/sub2api/gpt-6.2-astra (high)
+preset-model: 档 t6 → sub2api-responses/sub2api/gpt-6.2-astra (high)
 ```
 
-再查该会话的 `model/selection` 事件，provider 是 `magpie-responses`、
+再查该会话的 `model/selection` 事件，provider 是 `sub2api-responses`、
 model 是 `sub2api/gpt-6.2-astra`。网关侧 `/v1/responses` 有对应请求。

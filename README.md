@@ -22,7 +22,7 @@ sequenceDiagram
     S->>A: 建 agent，header.agentPreset = t6
     A->>A: setup 完成
     A->>P: agent/created（串行 await）
-    P->>A: header 是 t6 → agent.model.select(magpie-responses / sub2api/gpt-6.2-astra)
+    P->>A: header 是 t6 → agent.model.select(sub2api-responses / sub2api/gpt-6.2-astra)
     A->>A: 落 model/selection 事件
     A->>A: 第一条 prompt 用新路由
 ```
@@ -41,7 +41,7 @@ sequenceDiagram
       config:
         presets:
           - preset: t6
-            provider: magpie-responses
+            provider: sub2api-responses
             model: 'sub2api/gpt-6.2-astra'
             reasoningEffort: high
 ```
@@ -63,7 +63,7 @@ sequenceDiagram
 不需要调工具。效果看宿主日志：
 
 ```
-preset-model: 档 t6 → magpie-responses/sub2api/gpt-6.2-astra (high)
+preset-model: 档 t6 → sub2api-responses/sub2api/gpt-6.2-astra (high)
 ```
 
 ## 开发
