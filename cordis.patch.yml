@@ -8,6 +8,6 @@
         presets:
           # 档名跟 @deepseek-ai/dsh-agent-preset 注册的 id 对齐；不在表里的档一个字节都不动。
           - preset: t6
-            provider: magpie-responses
+            provider: sub2api-responses
             model: 'sub2api/gpt-6.2-astra'
             reasoningEffort: high
